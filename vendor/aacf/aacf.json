@@ -1,12 +1,12 @@
 {
  "meta": {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "framework": {
    "name": "AI Adoption Controls Framework",
    "short_name": "AACF",
-   "version": "1.2.1",
+   "version": "1.3.0",
    "status": "release",
-   "updated": "2026-11-15"
+   "updated": "2026-12-07"
   },
   "scale": {
    "baseline_level": 3,
@@ -181,6 +181,18 @@
      "mapped_by": "drafted with AI assistance, 2026-11-09",
      "reviewed_by": "the author, 2026-11-10",
      "checked": "2026-11-10"
+    }
+   },
+   "AICM": {
+    "name": "CSA AI Controls Matrix (AICM) v1.1.1",
+    "url": "https://cloudsecurityalliance.org/artifacts/ai-controls-matrix-v1-1",
+    "layer": "core",
+    "ref_pattern": "^[A-Z&]{2,4}-\\d{2}$",
+    "notice": "The CSA AI Controls Matrix (AICM) is the work of the Cloud Security Alliance (CSA). This cross-reference maps against AICM v1.1.1 by control ID only; the short descriptions are the author's own and no AICM text is reproduced. It is the author's mapping, not a CSA mapping, and has not been reviewed or endorsed by CSA, which publishes its own official mappings. The AICM remains under CSA's copyright terms and is not covered by this framework's licence. Obtain the AICM from the CSA: https://cloudsecurityalliance.org/artifacts/ai-controls-matrix-v1-1",
+    "provenance": {
+     "mapped_by": "drafted with AI assistance, 2026-11-09",
+     "reviewed_by": "the author, 2026-12-07",
+     "checked": "2026-11-26"
     }
    },
    "GDSPB": {
@@ -491,6 +503,13 @@
       "RSK-01"
      ],
      "mappings": [
+      {
+       "source": "AICM",
+       "ref": "GRC-15",
+       "strength": "partial",
+       "label": "Human oversight and control of AI",
+       "confidence": "high"
+      },
       {
        "source": "EUAIA",
        "ref": "Art 5",
@@ -869,6 +888,20 @@
      "dependencies": [],
      "mappings": [
       {
+       "source": "AICM",
+       "ref": "GRC-07",
+       "strength": "partial",
+       "label": "Register of applicable legal and regulatory duties",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "GRC-08",
+       "strength": "partial",
+       "label": "Contact with relevant interest groups",
+       "confidence": "high"
+      },
+      {
        "source": "ISO42001",
        "ref": "4.1",
        "strength": "partial",
@@ -1004,6 +1037,13 @@
       "STR-03"
      ],
      "mappings": [
+      {
+       "source": "AICM",
+       "ref": "I&S-02",
+       "strength": "partial",
+       "label": "Plan and monitor resource capacity",
+       "confidence": "medium"
+      },
       {
        "source": "ISO42001",
        "ref": "6.2",
@@ -1392,6 +1432,48 @@
      ],
      "mappings": [
       {
+       "source": "AICM",
+       "ref": "GRC-01",
+       "strength": "direct",
+       "label": "Leadership backed AI governance policy",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "GRC-03",
+       "strength": "partial",
+       "label": "Periodic review of organisational policies",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "GRC-09",
+       "strength": "direct",
+       "label": "Usage rules for AI services the organisation offers",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "HRS-02",
+       "strength": "partial",
+       "label": "Acceptable use of organisational technology",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "HRS-13",
+       "strength": "partial",
+       "label": "Staff aware of compliance responsibilities",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "HRS-15",
+       "strength": "direct",
+       "label": "Rules for staff use of AI",
+       "confidence": "high"
+      },
+      {
        "source": "AICSCOP",
        "ref": "4.5",
        "strength": "partial",
@@ -1616,6 +1698,20 @@
      "dependencies": [],
      "mappings": [
       {
+       "source": "AICM",
+       "ref": "GRC-01",
+       "strength": "partial",
+       "label": "Leadership backed AI governance policy",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "GRC-06",
+       "strength": "direct",
+       "label": "Roles for running governance programmes",
+       "confidence": "medium"
+      },
+      {
        "source": "ISO42001",
        "ref": "5.1",
        "strength": "direct",
@@ -1819,6 +1915,20 @@
       "GOV-02"
      ],
      "mappings": [
+      {
+       "source": "AICM",
+       "ref": "CCC-04",
+       "strength": "direct",
+       "label": "Only authorised additions, updates and removals",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "GRC-06",
+       "strength": "partial",
+       "label": "Roles for running governance programmes",
+       "confidence": "medium"
+      },
       {
        "source": "EUAIA",
        "ref": "Art 5",
@@ -2100,6 +2210,20 @@
      ],
      "mappings": [
       {
+       "source": "AICM",
+       "ref": "GRC-06",
+       "strength": "partial",
+       "label": "Roles for running governance programmes",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "GRC-12",
+       "strength": "partial",
+       "label": "Ethics review body for AI uses",
+       "confidence": "medium"
+      },
+      {
        "source": "GDSPB",
        "ref": "P10",
        "strength": "direct",
@@ -2309,6 +2433,27 @@
       "GOV-06"
      ],
      "mappings": [
+      {
+       "source": "AICM",
+       "ref": "DSP-06",
+       "strength": "partial",
+       "label": "Owners and stewards for sensitive data",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "GRC-02",
+       "strength": "partial",
+       "label": "Formal AI risk management programme",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "GRC-06",
+       "strength": "partial",
+       "label": "Roles for running governance programmes",
+       "confidence": "medium"
+      },
       {
        "source": "ATRS",
        "ref": "Tier 2 Owner and responsibility",
@@ -2587,6 +2732,41 @@
       "GOV-01"
      ],
      "mappings": [
+      {
+       "source": "AICM",
+       "ref": "DCS-06",
+       "strength": "partial",
+       "label": "Classifying assets by business risk",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "DCS-07",
+       "strength": "partial",
+       "label": "Catalogue tracking assets across sites",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-03",
+       "strength": "partial",
+       "label": "Inventory of sensitive and personal data",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "STA-08",
+       "strength": "direct",
+       "label": "Inventory of supply chain relationships",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "STA-09",
+       "strength": "partial",
+       "label": "Bill of materials for AI services",
+       "confidence": "high"
+      },
       {
        "source": "AICSCOP",
        "ref": "2.6",
@@ -2900,6 +3080,55 @@
      ],
      "mappings": [
       {
+       "source": "AICM",
+       "ref": "A&A-01",
+       "strength": "partial",
+       "label": "Documented, reviewed approach to audit and assurance",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "BCR-01",
+       "strength": "partial",
+       "label": "Owned continuity and resilience policy",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-01",
+       "strength": "partial",
+       "label": "Data handling policy across the data lifecycle",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-09",
+       "strength": "partial",
+       "label": "Assess privacy risk before processing personal data",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "GRC-01",
+       "strength": "partial",
+       "label": "Leadership backed AI governance policy",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "GRC-03",
+       "strength": "partial",
+       "label": "Periodic review of organisational policies",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "GRC-05",
+       "strength": "partial",
+       "label": "Information security programme across all domains",
+       "confidence": "medium"
+      },
+      {
        "source": "ATRS",
        "ref": "Scope exemptions",
        "strength": "partial",
@@ -3183,6 +3412,34 @@
      ],
      "mappings": [
       {
+       "source": "AICM",
+       "ref": "A&A-04",
+       "strength": "partial",
+       "label": "Checking compliance with applicable obligations and standards",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "CCC-08",
+       "strength": "partial",
+       "label": "Handling emergency and exceptional changes",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "GRC-04",
+       "strength": "direct",
+       "label": "Approved route for policy exceptions",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "STA-13",
+       "strength": "partial",
+       "label": "Internal checks on supplier conformance",
+       "confidence": "high"
+      },
+      {
        "source": "AICSCOP",
        "ref": "7.2",
        "strength": "partial",
@@ -3372,6 +3629,13 @@
       "GOV-06"
      ],
      "mappings": [
+      {
+       "source": "AICM",
+       "ref": "DSP-20",
+       "strength": "partial",
+       "label": "Trace data sources and disclose them as required",
+       "confidence": "medium"
+      },
       {
        "source": "AICSCOP",
        "ref": "10.1",
@@ -3880,6 +4144,13 @@
      ],
      "mappings": [
       {
+       "source": "AICM",
+       "ref": "GRC-02",
+       "strength": "partial",
+       "label": "Formal AI risk management programme",
+       "confidence": "medium"
+      },
+      {
        "source": "AICSCOP",
        "ref": "3.1",
        "strength": "partial",
@@ -4080,6 +4351,55 @@
       "RSK-01"
      ],
      "mappings": [
+      {
+       "source": "AICM",
+       "ref": "BCR-02",
+       "strength": "partial",
+       "label": "Impact analysis of disruption to set recovery criteria",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "CCC-01",
+       "strength": "partial",
+       "label": "Owned policy for managing change risk",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "GRC-02",
+       "strength": "direct",
+       "label": "Formal AI risk management programme",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "GRC-10",
+       "strength": "partial",
+       "label": "AI impact assessment through the lifecycle",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "MDS-11",
+       "strength": "partial",
+       "label": "Model and serving failure risk managed",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "MDS-12",
+       "strength": "partial",
+       "label": "Risk of open models assessed and tracked",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "TVM-10",
+       "strength": "partial",
+       "label": "Threats prioritised by recognised framework",
+       "confidence": "high"
+      },
       {
        "source": "AICSCOP",
        "ref": "2.1",
@@ -4522,6 +4842,34 @@
       "DAT-05"
      ],
      "mappings": [
+      {
+       "source": "AICM",
+       "ref": "DSP-08",
+       "strength": "partial",
+       "label": "Privacy built in and set by default",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-09",
+       "strength": "direct",
+       "label": "Assess privacy risk before processing personal data",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-22",
+       "strength": "partial",
+       "label": "Privacy enhancing techniques for training data",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "GRC-10",
+       "strength": "direct",
+       "label": "AI impact assessment through the lifecycle",
+       "confidence": "medium"
+      },
       {
        "source": "ATRS",
        "ref": "Tier 2 Operational data specification",
@@ -5067,6 +5415,34 @@
      ],
      "mappings": [
       {
+       "source": "AICM",
+       "ref": "A&A-04",
+       "strength": "partial",
+       "label": "Checking compliance with applicable obligations and standards",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "GRC-07",
+       "strength": "direct",
+       "label": "Register of applicable legal and regulatory duties",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "SEF-08",
+       "strength": "partial",
+       "label": "Security breaches notified as required",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "SEF-10",
+       "strength": "partial",
+       "label": "Contacts for authorities kept current",
+       "confidence": "high"
+      },
+      {
        "source": "ATRS",
        "ref": "Scope mandatory organisations",
        "strength": "partial",
@@ -5376,6 +5752,13 @@
      ],
      "mappings": [
       {
+       "source": "AICM",
+       "ref": "GRC-12",
+       "strength": "direct",
+       "label": "Ethics review body for AI uses",
+       "confidence": "medium"
+      },
+      {
        "source": "GDSPB",
        "ref": "P2",
        "strength": "direct",
@@ -5643,6 +6026,13 @@
       "RSK-03"
      ],
      "mappings": [
+      {
+       "source": "AICM",
+       "ref": "GRC-11",
+       "strength": "direct",
+       "label": "Regular bias and fairness evaluation",
+       "confidence": "high"
+      },
       {
        "source": "ATRS",
        "ref": "Tier 2 Development data specification",
@@ -5946,6 +6336,34 @@
       "RSK-02"
      ],
      "mappings": [
+      {
+       "source": "AICM",
+       "ref": "GRC-09",
+       "strength": "partial",
+       "label": "Usage rules for AI services the organisation offers",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "GRC-13",
+       "strength": "partial",
+       "label": "Set required explainability for AI services",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "GRC-15",
+       "strength": "direct",
+       "label": "Human oversight and control of AI",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "IAM-17",
+       "strength": "partial",
+       "label": "Authorised role for altering AI outputs",
+       "confidence": "high"
+      },
       {
        "source": "AICSCOP",
        "ref": "4.1",
@@ -6353,6 +6771,20 @@
      ],
      "mappings": [
       {
+       "source": "AICM",
+       "ref": "GRC-13",
+       "strength": "partial",
+       "label": "Set required explainability for AI services",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "GRC-14",
+       "strength": "partial",
+       "label": "Evaluate and report achieved explainability",
+       "confidence": "medium"
+      },
+      {
        "source": "AICSCOP",
        "ref": "4.2",
        "strength": "partial",
@@ -6675,6 +7107,55 @@
       "GOV-06"
      ],
      "mappings": [
+      {
+       "source": "AICM",
+       "ref": "BCR-05",
+       "strength": "partial",
+       "label": "Supporting continuity documentation, including from suppliers",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "STA-01",
+       "strength": "direct",
+       "label": "Managing risk from suppliers of AI",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "STA-10",
+       "strength": "direct",
+       "label": "Supply chain risk reviewed periodically",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "STA-12",
+       "strength": "partial",
+       "label": "Supplier agreements reviewed periodically",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "STA-15",
+       "strength": "partial",
+       "label": "Provider governance reviewed periodically",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "STA-16",
+       "strength": "partial",
+       "label": "Risk based supplier security assessment",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "TVM-13",
+       "strength": "partial",
+       "label": "Guardrails applied and re-evaluated",
+       "confidence": "high"
+      },
       {
        "source": "AICSCOP",
        "ref": "2.4",
@@ -7866,6 +8347,20 @@
      ],
      "mappings": [
       {
+       "source": "AICM",
+       "ref": "DSP-15",
+       "strength": "partial",
+       "label": "Approval before live data used outside production",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "I&S-05",
+       "strength": "partial",
+       "label": "Separate live and non-live environments",
+       "confidence": "medium"
+      },
+      {
        "source": "AICSCOP",
        "ref": "6.3",
        "strength": "partial",
@@ -8232,6 +8727,34 @@
       "GOV-06"
      ],
      "mappings": [
+      {
+       "source": "AICM",
+       "ref": "CCC-04",
+       "strength": "partial",
+       "label": "Only authorised additions, updates and removals",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "DCS-02",
+       "strength": "partial",
+       "label": "Wiping or destroying equipment used off site",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-02",
+       "strength": "partial",
+       "label": "Unrecoverable disposal of stored data",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-16",
+       "strength": "partial",
+       "label": "Retention, archiving and deletion rules",
+       "confidence": "medium"
+      },
       {
        "source": "AICSCOP",
        "ref": "13.1",
@@ -8727,6 +9250,13 @@
      ],
      "mappings": [
       {
+       "source": "AICM",
+       "ref": "I&S-02",
+       "strength": "partial",
+       "label": "Plan and monitor resource capacity",
+       "confidence": "medium"
+      },
+      {
        "source": "OWASPASI",
        "ref": "ASI02",
        "strength": "partial",
@@ -8856,6 +9386,69 @@
       "RSK-09"
      ],
      "mappings": [
+      {
+       "source": "AICM",
+       "ref": "CCC-05",
+       "strength": "partial",
+       "label": "Contract limits on changes affecting customers",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-13",
+       "strength": "partial",
+       "label": "Personal data passed to sub-processors",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-14",
+       "strength": "partial",
+       "label": "Tell data owners about sub-processors in advance",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "IPY-04",
+       "strength": "direct",
+       "label": "Contract terms for data access at exit",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "STA-01",
+       "strength": "partial",
+       "label": "Managing risk from suppliers of AI",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "STA-02",
+       "strength": "partial",
+       "label": "Shared security responsibility policy",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "STA-03",
+       "strength": "partial",
+       "label": "Shared responsibilities applied across suppliers",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "STA-11",
+       "strength": "direct",
+       "label": "Required terms in service agreements",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "STA-14",
+       "strength": "partial",
+       "label": "Providers bound to organisational requirements",
+       "confidence": "high"
+      },
       {
        "source": "AICSCOP",
        "ref": "2.7",
@@ -9079,6 +9672,62 @@
      ],
      "mappings": [
       {
+       "source": "AICM",
+       "ref": "BCR-05",
+       "strength": "partial",
+       "label": "Supporting continuity documentation, including from suppliers",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "IPY-01",
+       "strength": "partial",
+       "label": "Rules for moving data and services",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "IPY-04",
+       "strength": "partial",
+       "label": "Contract terms for data access at exit",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "STA-08",
+       "strength": "partial",
+       "label": "Inventory of supply chain relationships",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "STA-11",
+       "strength": "partial",
+       "label": "Required terms in service agreements",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "STA-12",
+       "strength": "partial",
+       "label": "Supplier agreements reviewed periodically",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "STA-13",
+       "strength": "partial",
+       "label": "Internal checks on supplier conformance",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "STA-14",
+       "strength": "partial",
+       "label": "Providers bound to organisational requirements",
+       "confidence": "high"
+      },
+      {
        "source": "AICSCOP",
        "ref": "3.3",
        "strength": "partial",
@@ -9227,6 +9876,34 @@
       "OPM-01"
      ],
      "mappings": [
+      {
+       "source": "AICM",
+       "ref": "AIS-04",
+       "strength": "partial",
+       "label": "Security built into every development lifecycle stage",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "AIS-12",
+       "strength": "partial",
+       "label": "Version control and review of code",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-07",
+       "strength": "direct",
+       "label": "Security built in from the design stage",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-08",
+       "strength": "direct",
+       "label": "Privacy built in and set by default",
+       "confidence": "high"
+      },
       {
        "source": "EUAIA",
        "ref": "Art 50(1)",
@@ -9567,6 +10244,41 @@
      ],
      "mappings": [
       {
+       "source": "AICM",
+       "ref": "AIS-07",
+       "strength": "partial",
+       "label": "Fixing security weaknesses found in applications",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "CCC-01",
+       "strength": "partial",
+       "label": "Owned policy for managing change risk",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "CCC-03",
+       "strength": "direct",
+       "label": "Operating a change procedure for assets",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "CCC-08",
+       "strength": "partial",
+       "label": "Handling emergency and exceptional changes",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "MDS-11",
+       "strength": "partial",
+       "label": "Model and serving failure risk managed",
+       "confidence": "medium"
+      },
+      {
        "source": "AICSCOP",
        "ref": "7.4",
        "strength": "partial",
@@ -9789,6 +10501,13 @@
      ],
      "mappings": [
       {
+       "source": "AICM",
+       "ref": "GRC-08",
+       "strength": "direct",
+       "label": "Contact with relevant interest groups",
+       "confidence": "high"
+      },
+      {
        "source": "GDSPB",
        "ref": "P7",
        "strength": "direct",
@@ -9933,6 +10652,62 @@
       "OPM-07"
      ],
      "mappings": [
+      {
+       "source": "AICM",
+       "ref": "BCR-01",
+       "strength": "partial",
+       "label": "Owned continuity and resilience policy",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "BCR-02",
+       "strength": "direct",
+       "label": "Impact analysis of disruption to set recovery criteria",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "BCR-03",
+       "strength": "direct",
+       "label": "Strategies to limit disruption and speed recovery",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "BCR-04",
+       "strength": "direct",
+       "label": "Approved continuity plan built on that strategy",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "BCR-05",
+       "strength": "partial",
+       "label": "Supporting continuity documentation, including from suppliers",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "BCR-06",
+       "strength": "direct",
+       "label": "Regular testing of continuity plans",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "BCR-07",
+       "strength": "direct",
+       "label": "Stakeholder communication during disruption",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "MDS-11",
+       "strength": "direct",
+       "label": "Model and serving failure risk managed",
+       "confidence": "medium"
+      },
       {
        "source": "AICSCOP",
        "ref": "2.2",
@@ -10560,6 +11335,13 @@
      "dependencies": [],
      "mappings": [
       {
+       "source": "AICM",
+       "ref": "DSP-06",
+       "strength": "direct",
+       "label": "Owners and stewards for sensitive data",
+       "confidence": "medium"
+      },
+      {
        "source": "AICSCOP",
        "ref": "2.1",
        "strength": "partial",
@@ -10711,6 +11493,20 @@
       "DAT-02"
      ],
      "mappings": [
+      {
+       "source": "AICM",
+       "ref": "DSP-23",
+       "strength": "partial",
+       "label": "Validate and version training data, block tampering",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-24",
+       "strength": "direct",
+       "label": "Training data relevant to intended use",
+       "confidence": "medium"
+      },
       {
        "source": "AICSCOP",
        "ref": "5.4",
@@ -10941,6 +11737,34 @@
      ],
      "mappings": [
       {
+       "source": "AICM",
+       "ref": "DCS-06",
+       "strength": "partial",
+       "label": "Classifying assets by business risk",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "DCS-07",
+       "strength": "partial",
+       "label": "Catalogue tracking assets across sites",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-03",
+       "strength": "direct",
+       "label": "Inventory of sensitive and personal data",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-04",
+       "strength": "partial",
+       "label": "Classify data by type and sensitivity",
+       "confidence": "high"
+      },
+      {
        "source": "AICSCOP",
        "ref": "5.1",
        "strength": "partial",
@@ -11099,6 +11923,41 @@
       "RSK-04"
      ],
      "mappings": [
+      {
+       "source": "AICM",
+       "ref": "DSP-08",
+       "strength": "partial",
+       "label": "Privacy built in and set by default",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-09",
+       "strength": "partial",
+       "label": "Assess privacy risk before processing personal data",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-11",
+       "strength": "direct",
+       "label": "Handle data subject rights requests",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-12",
+       "strength": "direct",
+       "label": "Process personal data only for stated purposes",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-22",
+       "strength": "direct",
+       "label": "Privacy enhancing techniques for training data",
+       "confidence": "medium"
+      },
       {
        "source": "AICSCOP",
        "ref": "2.5",
@@ -11453,6 +12312,83 @@
      ],
      "mappings": [
       {
+       "source": "AICM",
+       "ref": "DSP-01",
+       "strength": "partial",
+       "label": "Data handling policy across the data lifecycle",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-02",
+       "strength": "partial",
+       "label": "Unrecoverable disposal of stored data",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-04",
+       "strength": "partial",
+       "label": "Classify data by type and sensitivity",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-16",
+       "strength": "direct",
+       "label": "Retention, archiving and deletion rules",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "LOG-01",
+       "strength": "partial",
+       "label": "Policy for logging and monitoring",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "LOG-02",
+       "strength": "partial",
+       "label": "Audit logs kept secure and retained",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "LOG-07",
+       "strength": "partial",
+       "label": "Defined and reviewed logging scope",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "LOG-08",
+       "strength": "partial",
+       "label": "Sensitive data removed from logs",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "LOG-15",
+       "strength": "partial",
+       "label": "AI inputs logged for usage audit",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "LOG-16",
+       "strength": "partial",
+       "label": "AI outputs logged for usage audit",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "SEF-01",
+       "strength": "partial",
+       "label": "Security incident, discovery and forensics policy",
+       "confidence": "high"
+      },
+      {
        "source": "AICSCOP",
        "ref": "2.3",
        "strength": "partial",
@@ -11685,6 +12621,83 @@
       "DAT-02"
      ],
      "mappings": [
+      {
+       "source": "AICM",
+       "ref": "AIS-11",
+       "strength": "partial",
+       "label": "Limits on what AI agents can reach",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "DCS-03",
+       "strength": "partial",
+       "label": "Authorising moves of assets to other locations",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-05",
+       "strength": "partial",
+       "label": "Documented data flows, kept under review",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-10",
+       "strength": "partial",
+       "label": "Protect transfers of sensitive data",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-13",
+       "strength": "partial",
+       "label": "Personal data passed to sub-processors",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-15",
+       "strength": "direct",
+       "label": "Approval before live data used outside production",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-17",
+       "strength": "partial",
+       "label": "Protect sensitive data throughout its life",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "IAM-05",
+       "strength": "partial",
+       "label": "Least privilege for system access",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "IAM-06",
+       "strength": "partial",
+       "label": "Authorised and recorded access provisioning",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "IAM-16",
+       "strength": "direct",
+       "label": "Need to know access in AI context",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "I&S-05",
+       "strength": "partial",
+       "label": "Separate live and non-live environments",
+       "confidence": "medium"
+      },
       {
        "source": "AICSCOP",
        "ref": "2.5",
@@ -11944,6 +12957,41 @@
       "DAT-05"
      ],
      "mappings": [
+      {
+       "source": "AICM",
+       "ref": "DSP-20",
+       "strength": "direct",
+       "label": "Trace data sources and disclose them as required",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-23",
+       "strength": "partial",
+       "label": "Validate and version training data, block tampering",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "MDS-01",
+       "strength": "partial",
+       "label": "Training pipeline secured and kept current",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "MDS-04",
+       "strength": "partial",
+       "label": "Minimum content for model documentation",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "STA-09",
+       "strength": "partial",
+       "label": "Bill of materials for AI services",
+       "confidence": "high"
+      },
       {
        "source": "AICSCOP",
        "ref": "2.3",
@@ -12301,6 +13349,41 @@
      ],
      "mappings": [
       {
+       "source": "AICM",
+       "ref": "HRS-02",
+       "strength": "partial",
+       "label": "Acceptable use of organisational technology",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "HRS-15",
+       "strength": "partial",
+       "label": "Rules for staff use of AI",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "I&S-05",
+       "strength": "partial",
+       "label": "Separate live and non-live environments",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "MDS-01",
+       "strength": "partial",
+       "label": "Training pipeline secured and kept current",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "UEM-02",
+       "strength": "partial",
+       "label": "Approved applications for endpoints",
+       "confidence": "high"
+      },
+      {
        "source": "AICSCOP",
        "ref": "4.5",
        "strength": "direct",
@@ -12496,6 +13579,62 @@
      "applicability": "core",
      "dependencies": [],
      "mappings": [
+      {
+       "source": "AICM",
+       "ref": "AIS-02",
+       "strength": "partial",
+       "label": "Baseline security requirements for applications",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "AIS-06",
+       "strength": "partial",
+       "label": "Standardised, secure deployment of applications",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "AIS-09",
+       "strength": "partial",
+       "label": "Screening inputs for adversarial or unwanted content",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "AIS-10",
+       "strength": "partial",
+       "label": "Screening outputs for harmful or unwanted content",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-07",
+       "strength": "partial",
+       "label": "Security built in from the design stage",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "GRC-13",
+       "strength": "partial",
+       "label": "Set required explainability for AI services",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "TVM-02",
+       "strength": "partial",
+       "label": "Protection from malware and malicious instructions",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "TVM-13",
+       "strength": "direct",
+       "label": "Guardrails applied and re-evaluated",
+       "confidence": "high"
+      },
       {
        "source": "AICSCOP",
        "ref": "4.2",
@@ -12754,6 +13893,34 @@
      ],
      "mappings": [
       {
+       "source": "AICM",
+       "ref": "DCS-03",
+       "strength": "partial",
+       "label": "Authorising moves of assets to other locations",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-13",
+       "strength": "partial",
+       "label": "Personal data passed to sub-processors",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-14",
+       "strength": "partial",
+       "label": "Tell data owners about sub-processors in advance",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-19",
+       "strength": "direct",
+       "label": "Record where data is stored and processed",
+       "confidence": "medium"
+      },
+      {
        "source": "AICSCOP",
        "ref": "6.6",
        "strength": "partial",
@@ -12882,6 +14049,62 @@
       "TEC-02"
      ],
      "mappings": [
+      {
+       "source": "AICM",
+       "ref": "AIS-11",
+       "strength": "direct",
+       "label": "Limits on what AI agents can reach",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "AIS-13",
+       "strength": "partial",
+       "label": "Running AI tools in isolated environments",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-05",
+       "strength": "partial",
+       "label": "Documented data flows, kept under review",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "IAM-05",
+       "strength": "partial",
+       "label": "Least privilege for system access",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "IAM-06",
+       "strength": "partial",
+       "label": "Authorised and recorded access provisioning",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "IAM-18",
+       "strength": "direct",
+       "label": "Limit agent tools to what the task needs",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "IPY-01",
+       "strength": "partial",
+       "label": "Rules for moving data and services",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "TVM-13",
+       "strength": "partial",
+       "label": "Guardrails applied and re-evaluated",
+       "confidence": "high"
+      },
       {
        "source": "AICSCOP",
        "ref": "2.6",
@@ -13151,6 +14374,139 @@
       "TEC-06"
      ],
      "mappings": [
+      {
+       "source": "AICM",
+       "ref": "AIS-05",
+       "strength": "partial",
+       "label": "Security testing and acceptance before each release",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "AIS-06",
+       "strength": "partial",
+       "label": "Standardised, secure deployment of applications",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "AIS-12",
+       "strength": "partial",
+       "label": "Version control and review of code",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "BCR-08",
+       "strength": "partial",
+       "label": "Backing up data and proving restores",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "CCC-01",
+       "strength": "partial",
+       "label": "Owned policy for managing change risk",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "CCC-02",
+       "strength": "direct",
+       "label": "Approval, testing and release standards for changes",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "CCC-03",
+       "strength": "partial",
+       "label": "Operating a change procedure for assets",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "CCC-04",
+       "strength": "partial",
+       "label": "Only authorised additions, updates and removals",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "CCC-06",
+       "strength": "partial",
+       "label": "Documented configuration baselines kept under review",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "CCC-09",
+       "strength": "direct",
+       "label": "Rolling back to a known good state",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-23",
+       "strength": "partial",
+       "label": "Validate and version training data, block tampering",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "GRC-14",
+       "strength": "partial",
+       "label": "Evaluate and report achieved explainability",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "MDS-02",
+       "strength": "partial",
+       "label": "Model artefacts scanned at each handover",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "MDS-03",
+       "strength": "direct",
+       "label": "Process for model documentation",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "MDS-04",
+       "strength": "direct",
+       "label": "Minimum content for model documentation",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "MDS-05",
+       "strength": "direct",
+       "label": "Model documentation checked against model",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "MDS-08",
+       "strength": "partial",
+       "label": "Model checkpoints checked for tampering",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "MDS-09",
+       "strength": "partial",
+       "label": "Model origin verified on transfer or load",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "STA-04",
+       "strength": "partial",
+       "label": "Responsibility guidance given to customers",
+       "confidence": "medium"
+      },
       {
        "source": "AICSCOP",
        "ref": "2.3",
@@ -13734,6 +15090,41 @@
      ],
      "mappings": [
       {
+       "source": "AICM",
+       "ref": "AIS-05",
+       "strength": "partial",
+       "label": "Security testing and acceptance before each release",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "AIS-09",
+       "strength": "partial",
+       "label": "Screening inputs for adversarial or unwanted content",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "AIS-10",
+       "strength": "partial",
+       "label": "Screening outputs for harmful or unwanted content",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "CCC-02",
+       "strength": "direct",
+       "label": "Approval, testing and release standards for changes",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "GRC-14",
+       "strength": "direct",
+       "label": "Evaluate and report achieved explainability",
+       "confidence": "medium"
+      },
+      {
        "source": "AICSCOP",
        "ref": "2.2",
        "strength": "partial",
@@ -14266,6 +15657,55 @@
      ],
      "mappings": [
       {
+       "source": "AICM",
+       "ref": "BCR-03",
+       "strength": "partial",
+       "label": "Strategies to limit disruption and speed recovery",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "DCS-07",
+       "strength": "partial",
+       "label": "Catalogue tracking assets across sites",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "MDS-12",
+       "strength": "partial",
+       "label": "Risk of open models assessed and tracked",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "STA-08",
+       "strength": "partial",
+       "label": "Inventory of supply chain relationships",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "STA-09",
+       "strength": "direct",
+       "label": "Bill of materials for AI services",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "STA-10",
+       "strength": "partial",
+       "label": "Supply chain risk reviewed periodically",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "TVM-06",
+       "strength": "partial",
+       "label": "Third party library updates tracked",
+       "confidence": "high"
+      },
+      {
        "source": "AICSCOP",
        "ref": "5.1",
        "strength": "partial",
@@ -14437,6 +15877,27 @@
      ],
      "mappings": [
       {
+       "source": "AICM",
+       "ref": "CCC-04",
+       "strength": "partial",
+       "label": "Only authorised additions, updates and removals",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "UEM-02",
+       "strength": "partial",
+       "label": "Approved applications for endpoints",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "UEM-11",
+       "strength": "partial",
+       "label": "Endpoint data loss prevention",
+       "confidence": "high"
+      },
+      {
        "source": "UKDAIEF",
        "ref": "Privacy 8",
        "strength": "partial",
@@ -14540,6 +16001,62 @@
       "GOV-06"
      ],
      "mappings": [
+      {
+       "source": "AICM",
+       "ref": "AIS-02",
+       "strength": "partial",
+       "label": "Baseline security requirements for applications",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "GRC-05",
+       "strength": "partial",
+       "label": "Information security programme across all domains",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "LOG-01",
+       "strength": "partial",
+       "label": "Policy for logging and monitoring",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "LOG-03",
+       "strength": "partial",
+       "label": "Security events monitored with alerts raised",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "LOG-05",
+       "strength": "partial",
+       "label": "Log correlation, anomaly detection and response",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "LOG-07",
+       "strength": "partial",
+       "label": "Defined and reviewed logging scope",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "LOG-09",
+       "strength": "partial",
+       "label": "Audit records with security content",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "SEF-06",
+       "strength": "partial",
+       "label": "Security events triaged",
+       "confidence": "high"
+      },
       {
        "source": "AICSCOP",
        "ref": "2.2",
@@ -14908,6 +16425,76 @@
       "RSK-02"
      ],
      "mappings": [
+      {
+       "source": "AICM",
+       "ref": "AIS-04",
+       "strength": "partial",
+       "label": "Security built into every development lifecycle stage",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "AIS-09",
+       "strength": "partial",
+       "label": "Screening inputs for adversarial or unwanted content",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-07",
+       "strength": "partial",
+       "label": "Security built in from the design stage",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-21",
+       "strength": "partial",
+       "label": "Prevent and detect poisoning of training data",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "MDS-01",
+       "strength": "partial",
+       "label": "Training pipeline secured and kept current",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "MDS-06",
+       "strength": "direct",
+       "label": "Adversarial threats assessed per model",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "MDS-07",
+       "strength": "partial",
+       "label": "Models hardened against identified attacks",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "TVM-02",
+       "strength": "partial",
+       "label": "Protection from malware and malicious instructions",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "TVM-04",
+       "strength": "direct",
+       "label": "Analysing threats to AI services",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "TVM-10",
+       "strength": "partial",
+       "label": "Threats prioritised by recognised framework",
+       "confidence": "high"
+      },
       {
        "source": "AICSCOP",
        "ref": "2.1",
@@ -15324,6 +16911,153 @@
      ],
      "mappings": [
       {
+       "source": "AICM",
+       "ref": "AIS-07",
+       "strength": "partial",
+       "label": "Fixing security weaknesses found in applications",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-21",
+       "strength": "partial",
+       "label": "Prevent and detect poisoning of training data",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "MDS-01",
+       "strength": "partial",
+       "label": "Training pipeline secured and kept current",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "MDS-02",
+       "strength": "partial",
+       "label": "Model artefacts scanned at each handover",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "MDS-08",
+       "strength": "partial",
+       "label": "Model checkpoints checked for tampering",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "MDS-09",
+       "strength": "partial",
+       "label": "Model origin verified on transfer or load",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "MDS-12",
+       "strength": "direct",
+       "label": "Risk of open models assessed and tracked",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "STA-01",
+       "strength": "partial",
+       "label": "Managing risk from suppliers of AI",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "STA-02",
+       "strength": "direct",
+       "label": "Shared security responsibility policy",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "STA-03",
+       "strength": "partial",
+       "label": "Shared responsibilities applied across suppliers",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "STA-04",
+       "strength": "direct",
+       "label": "Responsibility guidance given to customers",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "STA-05",
+       "strength": "partial",
+       "label": "Ownership of each control delineated",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "STA-06",
+       "strength": "direct",
+       "label": "Responsibility documentation reviewed",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "STA-07",
+       "strength": "direct",
+       "label": "Own share of responsibilities implemented",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "STA-09",
+       "strength": "partial",
+       "label": "Bill of materials for AI services",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "STA-11",
+       "strength": "partial",
+       "label": "Required terms in service agreements",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "STA-14",
+       "strength": "partial",
+       "label": "Providers bound to organisational requirements",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "STA-16",
+       "strength": "direct",
+       "label": "Risk based supplier security assessment",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "TVM-01",
+       "strength": "partial",
+       "label": "Rules for finding and fixing flaws",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "TVM-06",
+       "strength": "partial",
+       "label": "Third party library updates tracked",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "TVM-11",
+       "strength": "partial",
+       "label": "Vulnerability work tracked and reported",
+       "confidence": "medium"
+      },
+      {
        "source": "AICSCOP",
        "ref": "2.4",
        "strength": "direct",
@@ -15604,6 +17338,69 @@
      ],
      "mappings": [
       {
+       "source": "AICM",
+       "ref": "AIS-10",
+       "strength": "partial",
+       "label": "Screening outputs for harmful or unwanted content",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-01",
+       "strength": "partial",
+       "label": "Data handling policy across the data lifecycle",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-04",
+       "strength": "partial",
+       "label": "Classify data by type and sensitivity",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-10",
+       "strength": "partial",
+       "label": "Protect transfers of sensitive data",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-17",
+       "strength": "partial",
+       "label": "Protect sensitive data throughout its life",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "HRS-12",
+       "strength": "partial",
+       "label": "Training for staff handling sensitive data",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "IAM-16",
+       "strength": "partial",
+       "label": "Need to know access in AI context",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "LOG-08",
+       "strength": "partial",
+       "label": "Sensitive data removed from logs",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "UEM-11",
+       "strength": "partial",
+       "label": "Endpoint data loss prevention",
+       "confidence": "high"
+      },
+      {
        "source": "AICSCOP",
        "ref": "2.5",
        "strength": "direct",
@@ -15863,6 +17660,125 @@
      ],
      "mappings": [
       {
+       "source": "AICM",
+       "ref": "AIS-07",
+       "strength": "partial",
+       "label": "Fixing security weaknesses found in applications",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "BCR-04",
+       "strength": "partial",
+       "label": "Approved continuity plan built on that strategy",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "BCR-06",
+       "strength": "partial",
+       "label": "Regular testing of continuity plans",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "BCR-08",
+       "strength": "partial",
+       "label": "Backing up data and proving restores",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "CCC-09",
+       "strength": "partial",
+       "label": "Rolling back to a known good state",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "LOG-05",
+       "strength": "partial",
+       "label": "Log correlation, anomaly detection and response",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "SEF-01",
+       "strength": "partial",
+       "label": "Security incident, discovery and forensics policy",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "SEF-02",
+       "strength": "partial",
+       "label": "Timely security incident handling policy",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "SEF-03",
+       "strength": "partial",
+       "label": "Incident response plan with communications",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "SEF-04",
+       "strength": "direct",
+       "label": "Incident response plans exercised",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "SEF-05",
+       "strength": "partial",
+       "label": "Security incident metrics reported",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "SEF-06",
+       "strength": "partial",
+       "label": "Security events triaged",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "SEF-07",
+       "strength": "partial",
+       "label": "Response by category and severity",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "SEF-08",
+       "strength": "direct",
+       "label": "Security breaches notified as required",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "SEF-09",
+       "strength": "partial",
+       "label": "Incident records kept and analysed",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "STA-04",
+       "strength": "partial",
+       "label": "Responsibility guidance given to customers",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "TVM-01",
+       "strength": "partial",
+       "label": "Rules for finding and fixing flaws",
+       "confidence": "medium"
+      },
+      {
        "source": "AICSCOP",
        "ref": "1.1",
        "strength": "partial",
@@ -16092,6 +18008,55 @@
       "SEC-02"
      ],
      "mappings": [
+      {
+       "source": "AICM",
+       "ref": "AIS-04",
+       "strength": "partial",
+       "label": "Security built into every development lifecycle stage",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "AIS-05",
+       "strength": "direct",
+       "label": "Security testing and acceptance before each release",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "AIS-09",
+       "strength": "partial",
+       "label": "Screening inputs for adversarial or unwanted content",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "MDS-07",
+       "strength": "partial",
+       "label": "Models hardened against identified attacks",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "TVM-02",
+       "strength": "partial",
+       "label": "Protection from malware and malicious instructions",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "TVM-07",
+       "strength": "partial",
+       "label": "Independent penetration testing",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "TVM-13",
+       "strength": "partial",
+       "label": "Guardrails applied and re-evaluated",
+       "confidence": "high"
+      },
       {
        "source": "AICSCOP",
        "ref": "2.2",
@@ -16480,6 +18445,34 @@
       "GOV-01"
      ],
      "mappings": [
+      {
+       "source": "AICM",
+       "ref": "HRS-11",
+       "strength": "partial",
+       "label": "Security awareness programme for all staff",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "HRS-12",
+       "strength": "partial",
+       "label": "Training for staff handling sensitive data",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "HRS-13",
+       "strength": "partial",
+       "label": "Staff aware of compliance responsibilities",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "HRS-14",
+       "strength": "partial",
+       "label": "Role based AI training programme",
+       "confidence": "high"
+      },
       {
        "source": "AICSCOP",
        "ref": "1.1",
@@ -16959,6 +18952,13 @@
      "dependencies": [],
      "mappings": [
       {
+       "source": "AICM",
+       "ref": "HRS-14",
+       "strength": "partial",
+       "label": "Role based AI training programme",
+       "confidence": "high"
+      },
+      {
        "source": "ISO42001",
        "ref": "7.2",
        "strength": "direct",
@@ -17125,6 +19125,34 @@
       "PPL-04"
      ],
      "mappings": [
+      {
+       "source": "AICM",
+       "ref": "AIS-04",
+       "strength": "partial",
+       "label": "Security built into every development lifecycle stage",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-07",
+       "strength": "partial",
+       "label": "Security built in from the design stage",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "HRS-12",
+       "strength": "partial",
+       "label": "Training for staff handling sensitive data",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "HRS-14",
+       "strength": "direct",
+       "label": "Role based AI training programme",
+       "confidence": "high"
+      },
       {
        "source": "AICSCOP",
        "ref": "1.1",
@@ -18333,6 +20361,13 @@
      ],
      "mappings": [
       {
+       "source": "AICM",
+       "ref": "SEF-09",
+       "strength": "partial",
+       "label": "Incident records kept and analysed",
+       "confidence": "medium"
+      },
+      {
        "source": "MITREAIMM",
        "ref": "P3.1",
        "strength": "direct",
@@ -18817,6 +20852,13 @@
      ],
      "mappings": [
       {
+       "source": "AICM",
+       "ref": "MDS-10",
+       "strength": "partial",
+       "label": "Model performance monitored for shifts",
+       "confidence": "high"
+      },
+      {
        "source": "ATRS",
        "ref": "Tier 2 Description and rationale",
        "strength": "partial",
@@ -19099,6 +21141,97 @@
       "TEC-05"
      ],
      "mappings": [
+      {
+       "source": "AICM",
+       "ref": "AIS-10",
+       "strength": "partial",
+       "label": "Screening outputs for harmful or unwanted content",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-12",
+       "strength": "partial",
+       "label": "Process personal data only for stated purposes",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "DSP-21",
+       "strength": "partial",
+       "label": "Prevent and detect poisoning of training data",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "GRC-09",
+       "strength": "partial",
+       "label": "Usage rules for AI services the organisation offers",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "GRC-11",
+       "strength": "partial",
+       "label": "Regular bias and fairness evaluation",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "LOG-01",
+       "strength": "partial",
+       "label": "Policy for logging and monitoring",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "LOG-03",
+       "strength": "partial",
+       "label": "Security events monitored with alerts raised",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "LOG-07",
+       "strength": "partial",
+       "label": "Defined and reviewed logging scope",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "LOG-09",
+       "strength": "partial",
+       "label": "Audit records with security content",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "LOG-15",
+       "strength": "partial",
+       "label": "AI inputs logged for usage audit",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "LOG-16",
+       "strength": "partial",
+       "label": "AI outputs logged for usage audit",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "MDS-10",
+       "strength": "direct",
+       "label": "Model performance monitored for shifts",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "TVM-13",
+       "strength": "partial",
+       "label": "Guardrails applied and re-evaluated",
+       "confidence": "high"
+      },
       {
        "source": "AICSCOP",
        "ref": "2.3",
@@ -19840,6 +21973,27 @@
      ],
      "mappings": [
       {
+       "source": "AICM",
+       "ref": "SEF-03",
+       "strength": "partial",
+       "label": "Incident response plan with communications",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "SEF-06",
+       "strength": "partial",
+       "label": "Security events triaged",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "SEF-09",
+       "strength": "partial",
+       "label": "Incident records kept and analysed",
+       "confidence": "medium"
+      },
+      {
        "source": "AICSCOP",
        "ref": "10.3",
        "strength": "partial",
@@ -20043,6 +22197,69 @@
       "RSK-02"
      ],
      "mappings": [
+      {
+       "source": "AICM",
+       "ref": "A&A-01",
+       "strength": "partial",
+       "label": "Documented, reviewed approach to audit and assurance",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "A&A-02",
+       "strength": "direct",
+       "label": "Regular independent audit against recognised standards",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "A&A-03",
+       "strength": "direct",
+       "label": "Audits planned by risk and triggered by change",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "A&A-04",
+       "strength": "direct",
+       "label": "Checking compliance with applicable obligations and standards",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "A&A-05",
+       "strength": "partial",
+       "label": "Managed process for running audits end to end",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "A&A-06",
+       "strength": "direct",
+       "label": "Corrective action plans for audit findings",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "MDS-05",
+       "strength": "partial",
+       "label": "Model documentation checked against model",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "STA-07",
+       "strength": "partial",
+       "label": "Own share of responsibilities implemented",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "STA-13",
+       "strength": "partial",
+       "label": "Internal checks on supplier conformance",
+       "confidence": "high"
+      },
       {
        "source": "AICSCOP",
        "ref": "9.2",
@@ -20557,6 +22774,13 @@
      ],
      "mappings": [
       {
+       "source": "AICM",
+       "ref": "A&A-02",
+       "strength": "partial",
+       "label": "Regular independent audit against recognised standards",
+       "confidence": "medium"
+      },
+      {
        "source": "ISO42001",
        "ref": "4.4",
        "strength": "partial",
@@ -20683,6 +22907,20 @@
       "MON-03"
      ],
      "mappings": [
+      {
+       "source": "AICM",
+       "ref": "A&A-06",
+       "strength": "partial",
+       "label": "Corrective action plans for audit findings",
+       "confidence": "high"
+      },
+      {
+       "source": "AICM",
+       "ref": "SEF-05",
+       "strength": "partial",
+       "label": "Security incident metrics reported",
+       "confidence": "medium"
+      },
       {
        "source": "ISO42001",
        "ref": "9.3",
@@ -20829,6 +23067,27 @@
       "RSK-04"
      ],
      "mappings": [
+      {
+       "source": "AICM",
+       "ref": "BCR-07",
+       "strength": "partial",
+       "label": "Stakeholder communication during disruption",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "SEF-03",
+       "strength": "partial",
+       "label": "Incident response plan with communications",
+       "confidence": "medium"
+      },
+      {
+       "source": "AICM",
+       "ref": "SEF-08",
+       "strength": "partial",
+       "label": "Security breaches notified as required",
+       "confidence": "high"
+      },
       {
        "source": "EUAIA",
        "ref": "Art 26(5)",

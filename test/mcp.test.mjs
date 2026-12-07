@@ -58,7 +58,9 @@ for (const era of ["modern", "legacy"]) {
       const info = json(await client.callTool({ name: "get_framework_info", arguments: {} }));
       assert.equal(info.controls, 93);
       assert.equal(info.cite.licence.startsWith("CC BY-SA 4.0"), true);
-      assert.equal(info.standards.AICM, undefined);
+      assert.match(info.standards.AICM.name, /AICM\) v1\.1\.1$/);
+      assert.match(info.standards.AICM.notice, /not been reviewed or endorsed by CSA/);
+      assert.equal(info.standards.OWASPLLM?.notice, undefined);
     });
 
     test("get_control returns the full record with cross-references", async () => {

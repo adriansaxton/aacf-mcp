@@ -11,7 +11,7 @@
   "scripts": {
     "vendor": "node scripts/vendor-release.mjs",
     "build:data": "node scripts/build-data.mjs",
-    "test": "npm run build:data && npm run test:bundle && node --test test/",
+    "test": "npm run build:data && npm run test:bundle && node --test test/*.test.mjs",
     "typecheck": "tsc",
     "test:bundle": "esbuild src/index.ts --bundle --platform=node --format=esm --target=node20 --outfile=.test-build/worker.mjs --log-level=warning"
   },

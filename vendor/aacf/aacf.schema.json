@@ -15,7 +15,7 @@
       "properties": {
         "schema_version": {
           "description": "Version of this data shape (semantic versioning).",
-          "const": "1.0.0"
+          "const": "1.1.0"
         },
         "framework": {
           "type": "object",
@@ -80,6 +80,7 @@
               "url": {"type": "string", "pattern": "^https://"},
               "layer": {"type": "string", "description": "A key of meta.applicability."},
               "ref_pattern": {"type": "string", "description": "Regular expression every ref from this source matches."},
+              "notice": {"type": "string", "description": "Attribution and terms for this source, to show with its cross-reference."},
               "provenance": {
                 "type": "object",
                 "required": ["mapped_by"],

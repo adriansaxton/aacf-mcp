@@ -44,9 +44,9 @@ test("coverage counts agree with the reverse index", () => {
   }
 });
 
-test("held-back sources never appear", () => {
-  assert.equal(out.vocab.sources.AICM, undefined);
-  assert.equal(out.refs.AICM, undefined);
+test("AICM is published by control ID with CSA's notice (framework 1.3.0)", () => {
+  assert.match(out.vocab.sources.AICM.notice, /not a CSA mapping/);
+  assert.ok(Object.keys(out.refs.AICM).length > 0);
 });
 
 test("references sort in natural order", () => {

@@ -100,7 +100,8 @@ export function frameworkInfo() {
     overlays: Object.fromEntries(Object.entries(v.overlays).map(([k, o]) => [k, `${o.name}: ${o.meaning}`])),
     owner_roles: v.owner_roles, lifecycle_stages: v.lifecycle_stages,
     standards: Object.fromEntries(Object.entries(v.sources).map(([k, s]) => [k, { name: s.name, url: s.url,
-      cross_referenced_items: data.coverage[k]?.items ?? 0 }])),
+      cross_referenced_items: data.coverage[k]?.items ?? 0,
+      ...((s as { notice?: string }).notice && { notice: (s as { notice?: string }).notice }) }])),
     profiles: Object.fromEntries(Object.entries(data.profiles).map(([k, p]) => [k, { name: p.name, summary: p.summary,
       controls: p.controls.length }])),
     note: "Cross-references show which controls address an item of a standard. They are coverage, not a " +
@@ -115,6 +116,15 @@ export function listDomains() {
     controls: d.controls.map((id) => ({ id, title: data.controls[id].title })) })), cite: citation() };
 }
 
+// A source's attribution and terms (e.g. CSA's conditions for the AICM), returned wherever its items appear
+const sourceNotices = (codes: string[]) => {
+  const out = Object.fromEntries([...new Set(codes)].flatMap((k) => {
+    const n = (data.vocab.sources[k] as { notice?: string }).notice;
+    return n ? [[k, n]] : [];
+  }));
+  return Object.keys(out).length ? { source_notices: out } : {};
+};
+
 export function getControl(id: string) {
   const c = getControlRecord(id);
   const { mappings, domain, ...rest } = c;
@@ -125,6 +135,7 @@ export function getControl(id: string) {
              contributors: c.owner.contributors },
     cross_references: mappings.map(([s, ref, strength, confidence]) => ({
       standard: s, standard_name: data.vocab.sources[s].name, ref, item: data.refs[s][ref], strength, confidence })),
+    ...sourceNotices(mappings.map(([s]) => s)),
     url: controlUrl(c.id), cite: citation(),
   };
 }
@@ -197,6 +208,7 @@ export function getMapping(standard: string, ref: string) {
       controls: refs[r].map(([id, strength, confidence]) => ({ id, title: data.controls[id].title, strength,
         confidence, url: controlUrl(id) })) })),
     note: "direct: the control addresses the item; partial: it addresses part of it. Coverage, not a compliance finding.",
+    ...sourceNotices([s]),
     cite: citation(),
   };
 }
@@ -210,6 +222,7 @@ export function getStandardCoverage(standard: string) {
       best: hits.some((h) => h[1] === "direct") ? "direct" : "partial",
       controls: hits.map(([id, strength]) => `${id} (${strength})`) })),
     note: "Only items with at least one cross-reference are listed. Coverage, not a compliance finding.",
+    ...sourceNotices([s]),
     cite: citation(),
   };
 }
